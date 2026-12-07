@@ -1,3 +1,5 @@
+![Tests](https://github.com/kabir-755/library-system/actions/workflows/tests.yml/badge.svg)
+
 # Library Management System
 
 A console-based library system in Java demonstrating object-oriented design,
